@@ -1,0 +1,9 @@
+{
+  "name": "outfit-advisor",
+  "version": "1.0.0",
+  "description": "AI-powered daily outfit advisor based on weather conditions",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
